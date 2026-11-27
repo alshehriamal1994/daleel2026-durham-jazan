@@ -1,5 +1,12 @@
 # Durham-Jazan at Daleel 2026
 
+Our team was awarded first prize in the Daleel 2026 shared task. The organisers
+ranked the teams on their system description papers and placed ours first.
+
+The paper introduces segment-concatenation generation, a simple way to have a
+language model write span-annotated Arabic training data with exact character
+offsets. It also shows that tuning decision thresholds on validation data does
+not carry over to new data.
 This repository accompanies the Durham-Jazan system description paper for the
 **Daleel 2026 shared task on Arabic Argumentative Discourse Mining** (ArabicNLP 2026,
 held with EMNLP 2026). It contains our code, our synthetic training data, and the
