@@ -7,6 +7,7 @@ The paper introduces segment-concatenation generation, a simple way to have a
 language model write span-annotated Arabic training data with exact character
 offsets. It also shows that tuning decision thresholds on validation data does
 not carry over to new data.
+
 This repository accompanies the Durham-Jazan system description paper for the
 **Daleel 2026 shared task on Arabic Argumentative Discourse Mining** (ArabicNLP 2026,
 held with EMNLP 2026). It contains our code, our synthetic training data, and the
@@ -14,7 +15,9 @@ scripts behind every figure and analysis in the paper.
 
 **Paper:** *Durham-Jazan at Daleel 2026: Domain-Routed Ensembles, LLM Augmentation, and the
 Limits of Decision-Rule Tuning for Arabic Argument Mining.* Amal Saad Alshehri, Nelly Bencomo, Housam Babiker,
-and Amir Atapour-Abarghouei.
+and Amir Atapour-Abarghouei. In *Proceedings of The Fourth Arabic Natural Language Processing
+Conference: Shared Tasks*, pages 1328 to 1343, Budapest, Hungary, 2026.
+https://aclanthology.org/2026.arabicnlp-sharedtasks.166/
 
 <p align="center"><img src="assets/example.png" width="420" alt="A gold span annotation from the development set"></p>
 
@@ -44,15 +47,15 @@ python demo_segment_concat.py
 
 ## Final official results
 
-Taken from the organisers' official results sheet. Ed and Db are the editorial and debate
+Taken from the organisers' official results sheet, as corrected on 10 September 2026. Ed and Db are the editorial and debate
 columns. The entrant count excludes the organisers' baseline.
 
 | Track | Score | Ed | Db | Rank | Winner |
 |---|---|---|---|---|---|
 | Task 2 Closed | 0.729 overlap-F1 | 0.610 | 0.762 | 6th of 8 | 0.755 |
-| Task 2 Open | 0.736 overlap-F1 | 0.627 | 0.766 | 2nd of 2 | 0.755 |
+| Task 2 Open | 0.736 overlap-F1 | 0.627 | 0.766 | 1st of 1 | 0.736 |
 | Task 1 Closed | 0.657 macro-F1 | 0.501 | 0.741 | 5th of 10 | 0.712 |
-| Task 1 Open | 0.669 macro-F1 | 0.501 | 0.762 | 2nd of 3 | 0.712 |
+| Task 1 Open | 0.669 macro-F1 | 0.501 | 0.762 | 1st of 2 | 0.669 |
 
 In the development phase we finished first on both Open leaderboards. The evaluation-phase
 ranks above are the final official standings and include submissions made after ours.
@@ -216,10 +219,37 @@ The official task data belongs to the Daleel 2026 organisers and is not included
 ## Citation
 
 ```bibtex
-@inproceedings{durham-jazan-daleel2026,
-  title  = "Durham-Jazan at Daleel 2026: Domain-Routed Ensembles, LLM Augmentation, and the Limits of Decision-Rule Tuning for Arabic Argument Mining",
-  author = "Alshehri, Amal Saad and Bencomo, Nelly and Babiker, Housam and Atapour-Abarghouei, Amir",
-  booktitle = "Proceedings of ArabicNLP 2026",
-  year   = "2026"
+@inproceedings{alshehri-etal-2026-durham,
+    title = "{D}urham-Jazan at Daleel 2026: Domain-Routed Ensembles, {LLM} Augmentation, and the Limits of Decision-Rule Tuning for {A}rabic Argument Mining",
+    author = "Alshehri, Amal Saad  and
+      Bencomo, Nelly  and
+      Babiker, Housam  and
+      Atapour-Abarghouei, Amir",
+    editor = "Abdul-Mageed, Muhammad  and
+      Elsayed, Tamer  and
+      Bouamor, Houda  and
+      El-Beltagy, Samhaa  and
+      Al-Khalifa, Hend  and
+      Abdelali, Ahmed  and
+      Elmadany, AbdelRahim  and
+      El Mekki, Abdellah  and
+      Darwish, Kareem  and
+      Alkhereyf, Sakhar  and
+      Luqman, Hamzah  and
+      Khalifa, Salam  and
+      Magdy, Samar  and
+      Alyafeai, Zaid  and
+      Hamed, Injy  and
+      Zaghouani, Wajdi  and
+      Zitouni, Imed",
+    booktitle = "Proceedings of The Fourth {A}rabic Natural Language Processing Conference: Shared Tasks",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.arabicnlp-sharedtasks.166/",
+    doi = "10.18653/2026.arabicnlp-sharedtasks.166",
+    pages = "1328--1343",
+    ISBN = "979-8-89176-497-2"
 }
 ```
