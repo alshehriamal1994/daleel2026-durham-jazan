@@ -3,6 +3,8 @@
 Our team was awarded first prize in the Daleel 2026 shared task. The organisers
 ranked the teams on their system description papers and placed ours first.
 
+<p align="center"><a href="assets/daleel-2026-certificate.jpg"><img src="assets/daleel-2026-certificate.jpg" width="420" alt="Shared Task Award certificate, Daleel 2026, ArabicNLP at EMNLP 2026, presented to Amal Saad Alshehri, Nelly Bencomo, Housam Babiker and Amir Atapour-Abarghouei"></a></p>
+
 The paper introduces segment-concatenation generation, a simple way to have a
 language model write span-annotated Arabic training data with exact character
 offsets. It also shows that tuning decision thresholds on validation data does
